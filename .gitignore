@@ -1,0 +1,7 @@
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+setup_commits.sh
+setup_commits.ps1
